@@ -4,6 +4,12 @@ Welcome to **EquiPay**, a smart-contract powered solution built on the **Stellar
 
 Managing shared expenses among friends, roommates, or travel companions often relies on centralized apps that require personal data and trust in a third-party server. EquiPay brings expense-splitting to Web3, giving users a transparent, trustless, and immutable ledger to track exactly who owes what.
 
+## 🔗 Contract Details
+
+- **Testnet Contract ID**: `CDMK3IP7FJYRSGAGO5B3Q6NZXALWFZCXSIFXWFUQY3JAWSXW7NKBLKJB`
+
+![EquiPay Preview](screenshot.png)
+
 ## 🌟 Why EquiPay?
 
 Traditional finance apps control your data and can alter records. EquiPay runs entirely on the blockchain:
